@@ -21,6 +21,9 @@ A beginner-friendly Python trading bot for Polymarket with gasless transactions 
 
 ```bash
 git clone https://github.com/your-username/polymarket-trading-bot.git
+mkdir ~/penv
+python3 -m venv ~/penv/polymarket-trading-bot
+source ~/penv/polymarket-trading-bot/bin/activate
 cd polymarket-trading-bot
 pip install -r requirements.txt
 ```
